@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TOSS KING AJAY</title>
+
+  <!-- Meta Pixel Code -->
+  <script>
+    const PIXEL_ID = '2293730281173406';
+
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+
+    fbq('init', PIXEL_ID);
+    fbq('track', 'PageView');
+  </script>
+  <noscript>
+    <img height="1" width="1" style="display:none"
+      src="https://www.facebook.com/tr?id=2293730281173406&ev=PageView&noscript=1" />
+  </noscript>
+  <!-- End Meta Pixel Code -->
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      background:
+        radial-gradient(circle at 20% 10%, rgba(16, 185, 129, 0.16), transparent 45%),
+        radial-gradient(circle at 85% 85%, rgba(59, 130, 246, 0.16), transparent 45%),
+        #050b0d;
+      color: #ffffff;
+    }
+
+    .card {
+      width: 100%;
+      max-width: 420px;
+      border-radius: 24px;
+      padding: 34px 24px 28px;
+      background: linear-gradient(180deg, rgba(25, 42, 49, 0.92) 0%, rgba(11, 18, 26, 0.96) 100%);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+      text-align: center;
+    }
+
+    .title {
+      font-size: 26px;
+      font-weight: 800;
+      letter-spacing: 0.6px;
+      text-transform: uppercase;
+      margin-bottom: 20px;
+    }
+
+    .badge {
+      background: #f5be0b;
+      color: #0b0f12;
+      font-weight: 700;
+      font-size: 15px;
+      line-height: 1.35;
+      padding: 14px 16px;
+      border-radius: 12px;
+      margin-bottom: 24px;
+    }
+
+    .timer-text {
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 0.6px;
+      text-transform: uppercase;
+      color: #e2e8f0;
+      margin-bottom: 16px;
+    }
+
+    .timer-text span {
+      color: #38bdf8;
+    }
+
+    .join-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      width: 100%;
+      padding: 18px 20px;
+      border-radius: 16px;
+      text-decoration: none;
+      color: #ffffff;
+      font-weight: 800;
+      font-size: 17px;
+      line-height: 1.25;
+      letter-spacing: 0.4px;
+      background: linear-gradient(90deg, #f45c6a 0%, #c060c8 50%, #4d96ff 100%);
+      border: 1.5px solid rgba(255, 255, 255, 0.65);
+      box-shadow: 0 12px 28px rgba(77, 150, 255, 0.28);
+      transition: transform 0.15s ease, filter 0.15s ease;
+    }
+
+    .join-btn:hover {
+      transform: translateY(-2px);
+      filter: brightness(1.05);
+    }
+
+    .join-btn:active {
+      transform: translateY(0);
+    }
+
+    .telegram-icon {
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      background: #ffffff;
+      color: #2c8de0;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .telegram-icon svg {
+      width: 16px;
+      height: 16px;
+      transform: translateX(-1px);
+    }
+
+    .divider {
+      height: 1px;
+      background: rgba(255, 255, 255, 0.12);
+      margin: 26px 0 20px;
+    }
+
+    .disclaimer {
+      font-size: 12.5px;
+      line-height: 1.55;
+      color: #94a3b8;
+      margin-bottom: 22px;
+    }
+
+    .ad-label {
+      display: inline-block;
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+      color: #1d4ed8;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <h1 class="title">TOSS KING AJAY</h1>
+
+    <div class="badge">
+      Accurate analysis &bull; Match Update &bull; Right Pred!ction
+    </div>
+
+    <p class="timer-text">
+      FREE JOINING ENDS IN <span id="countdown">10s</span>
+    </p>
+
+    <a
+      id="telegramJoinBtn"
+      class="join-btn"
+      href="https://t.me/+S0_XYlfTH-diYjM1"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      <span>JOIN TELEGRAM FOR NEW<br />UPDATE</span>
+      <span class="telegram-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="currentColor">
+          <path d="M21.8 3.2c-.3-.2-.7-.3-1.1-.1L2.7 10.2c-.5.2-.8.7-.7 1.2.1.5.5.9 1 .9l4.4.8 1.7 5.4c.2.5.6.8 1.1.8.3 0 .6-.1.9-.3l2.5-2.1 4.8 3.5c.2.1.4.2.7.2.3 0 .5-.1.7-.3.2-.2.4-.5.4-.8l2.9-16.2c.1-.4-.1-.8-.4-1.1zM9.8 14.3l8.6-7.6-6.9 9.2-.3 2.7-1.4-4.3z" />
+        </svg>
+      </span>
+    </a>
+
+    <div class="divider"></div>
+
+    <p class="disclaimer">
+      Disclaimer: This channel shares cricket updates, analysis, and general information for fans. It does not promote betting or gambling. No outcomes are guaranteed. Please verify independently and act responsibly.
+    </p>
+
+    <a class="ad-label" href="#top">THIS AD BY GLOBAL ADS</a>
+  </main>
+
+  <script>
+    // Countdown timer
+    let seconds = 10;
+    const countdownEl = document.getElementById('countdown');
+    const timer = setInterval(() => {
+      seconds -= 1;
+      if (seconds <= 0) {
+        countdownEl.textContent = '0s';
+        clearInterval(timer);
+      } else {
+        countdownEl.textContent = `${seconds}s`;
+      }
+    }, 1000);
+
+    // Manual Meta Pixel event helper
+    // Apne manual event ka naam yahan change karein (e.g. 'Lead', 'Subscribe', 'JoinClick')
+    const MANUAL_EVENT_NAME = 'Lead';
+    const IS_CUSTOM_EVENT = false; // custom event ke liye true karein
+
+    function fireManualPixelEvent(eventName = MANUAL_EVENT_NAME, params = {}) {
+      if (typeof fbq !== 'function') return;
+      if (IS_CUSTOM_EVENT) {
+        fbq('trackCustom', eventName, params);
+      } else {
+        fbq('track', eventName, params);
+      }
+    }
+
+    const joinBtn = document.getElementById('telegramJoinBtn');
+    joinBtn.addEventListener('click', function (e) {
+      e.preventDefault();
+      const targetUrl = this.href;
+
+      fireManualPixelEvent(MANUAL_EVENT_NAME, {
+        content_name: 'Telegram Join Button',
+        destination: targetUrl
+      });
+
+      // Pixel request ko browser se nikalne ke liye chhota delay
+      setTimeout(() => {
+        window.open(targetUrl, '_blank', 'noopener,noreferrer');
+      }, 180);
+    });
+  </script>
+</body>
+</html>
