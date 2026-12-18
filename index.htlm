@@ -212,10 +212,10 @@
       }
     }, 1000);
 
-    // Manual Meta Pixel event helper
-    // Apne manual event ka naam yahan change karein (e.g. 'Lead', 'Subscribe', 'JoinClick')
+    // Manual Meta Pixel Event Setting
+    // Apna event naam yahan set karein: e.g. 'Lead', 'Subscribe', 'Contact', ya custom naam
     const MANUAL_EVENT_NAME = 'Lead';
-    const IS_CUSTOM_EVENT = false; // custom event ke liye true karein
+    const IS_CUSTOM_EVENT = false; // agar custom event ho to true kar dein
 
     function fireManualPixelEvent(eventName = MANUAL_EVENT_NAME, params = {}) {
       if (typeof fbq !== 'function') return;
@@ -236,7 +236,6 @@
         destination: targetUrl
       });
 
-      // Pixel request ko browser se nikalne ke liye chhota delay
       setTimeout(() => {
         window.open(targetUrl, '_blank', 'noopener,noreferrer');
       }, 180);
